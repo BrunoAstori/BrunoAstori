@@ -66,13 +66,12 @@
     <td width="50%" valign="top">
       <h3>💻 <a href="https://github.com/BrunoAstori/TP-Integrador-DDS">Préstamo de equipos</a></h3>
       <p>App web full-stack, hecha en pareja, para solicitar, aprobar y devolver equipos, con roles de usuario, encargado y administrador.</p>
-      <p>🔐 API REST con JWT, historial de cambios por solicitud, filtros, panel resumen y tests con Jest.</p>
+      <p>🔐 API REST con JWT, historial de cambios por solicitud, filtros y panel resumen.</p>
       <p>
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
         <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"/>
         <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
-        <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest"/>
       </p>
     </td>
   </tr>

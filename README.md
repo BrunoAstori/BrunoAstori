@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=900&color=3B82F6&center=true&vCenter=true&width=620&lines=Estudiante+de+Ingenier%C3%ADa+en+Sistemas+%C2%B7+UTN+C%C3%B3rdoba;Me+interesan+los+datos+y+las+bases+de+datos;SQL+%C2%B7+Python+%C2%B7+Java+%C2%B7+Spring+Boot+%C2%B7+React;Buscando+mi+primera+experiencia+en+IT" alt="Presentación animada"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=3B82F6&center=true&vCenter=true&width=720&lines=Estudiante+de+Ingenier%C3%ADa+en+Sistemas+%C2%B7+UTN+C%C3%B3rdoba;Me+interesan+los+datos+y+las+bases+de+datos;SQL+%C2%B7+Python+%C2%B7+Java+%C2%B7+Spring+Boot+%C2%B7+React;Buscando+mi+primera+experiencia+en+IT" alt="Presentación animada"/>
 </p>
 
 <p align="center">

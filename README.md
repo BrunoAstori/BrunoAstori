@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=3B82F6&center=true&vCenter=true&width=720&lines=Estudiante+de+Ingenier%C3%ADa+en+Sistemas+%C2%B7+UTN+C%C3%B3rdoba;Me+interesan+los+datos+y+las+bases+de+datos;SQL+%C2%B7+Python+%C2%B7+Java+%C2%B7+Spring+Boot+%C2%B7+React;Buscando+mi+primera+experiencia+en+IT" alt="Presentación animada"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=3B82F6&center=true&vCenter=true&width=720&lines=Estudiante+de+Ingenier%C3%ADa+en+Sistemas+%C2%B7+UTN+C%C3%B3rdoba;Me+interesan+los+datos+y+las+bases+de+datos;SQL+%C2%B7+Python+%C2%B7+Java+%C2%B7+Spring+Boot+%C2%B7+PostgreSQL;Buscando+mi+primera+experiencia+en+IT" alt="Presentación animada"/>
 </p>
 
 <p align="center">
@@ -16,11 +16,12 @@
 
 ## 👨‍💻 Sobre mí
 
-- 🎓 Cursando **4to año de Ingeniería en Sistemas de Información** en la UTN Córdoba, sin materias adeudadas.
+- 🎓 Estudio **Ingeniería en Sistemas de Información** en la UTN Córdoba, con **3er año aprobado**. En 2027 empiezo 4to, y estimo recibir el título intermedio a mediados de febrero.
+- 🧩 Desarrollé en equipo el backend de un sistema para organizar carreras de ciclismo, con **microservicios en Java y Spring Boot**.
 - 🗄️ Me interesa el mundo de los **datos**: diseño de bases relacionales, SQL y organizar la información para tomar mejores decisiones.
-- 🧩 En la facultad desarrollé **backends con microservicios** y **aplicaciones full-stack**, siempre en equipo con Git y Jira.
-- 🌱 Ahora mismo estoy profundizando en **SQL y modelado de datos**, y mejorando mi **inglés**.
-- 🔎 Busco mi **primera experiencia profesional** (pasantía o puesto junior), idealmente en datos y abierto a otras áreas de IT.
+- 🌱 Ahora mismo estoy haciendo un curso de **Python**, profundizando en **SQL** y mejorando mi **inglés**.
+- 📦 Antes trabajé más de tres años gestionando pedidos en un e-commerce.
+- 🔎 Busco una **pasantía o puesto junior** en desarrollo o bases de datos.
 
 ---
 
@@ -28,14 +29,14 @@
 
 <p align="center"><b>🗄️ Datos</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" alt="Bases de datos"/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" alt="Bases de datos"/>
   &nbsp;
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
 </p>
 
 <p align="center"><b>💻 Lenguajes y frameworks</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,js,spring,nodejs,express,react,bootstrap&theme=dark" alt="Lenguajes y frameworks"/>
+  <img src="https://skillicons.dev/icons?i=py,java,js,spring,nodejs,react&theme=dark" alt="Lenguajes y frameworks"/>
 </p>
 
 <p align="center"><b>🧰 Herramientas</b></p>
@@ -47,35 +48,24 @@
 
 ---
 
-## 🚀 Proyectos destacados
+## 🚀 Proyecto destacado
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚴 <a href="https://github.com/BrunoAstori/tpi-bicibike">Gestión de carreras de ciclismo</a></h3>
-      <p>Backend para organizar carreras: inscripción con categoría y dorsal automáticos, cobro con Mercado Pago, cronometraje por chip y publicación de resultados.</p>
-      <p>🏗️ 4 microservicios, cada uno con su base PostgreSQL, API Gateway y autenticación con Keycloak.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-        <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-        <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white" alt="Keycloak"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💻 <a href="https://github.com/BrunoAstori/TP-Integrador-DDS">Préstamo de equipos</a></h3>
-      <p>App web full-stack, hecha en pareja, para solicitar, aprobar y devolver equipos, con roles de usuario, encargado y administrador.</p>
-      <p>🔐 API REST con JWT, historial de cambios por solicitud, filtros y panel resumen.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express"/>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"/>
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
-      </p>
-    </td>
-  </tr>
-</table>
+### 🚴 [Sistema de gestión de carreras de ciclismo](https://github.com/BrunoAstori/tpi-bicibike)
+
+Integrador de Backend (UTN) · 2026 · Equipo de 3 · Nota: 10
+
+- Backend para organizar carreras de ciclismo en calle, desde la inscripción hasta los resultados. Partimos de una necesidad real: una conocida del equipo necesitaba algo así.
+- Lo armamos con microservicios en Java y Spring Boot, cada uno con su propia base de datos PostgreSQL.
+- Integramos Mercado Pago para cobrar las inscripciones y Keycloak para el inicio de sesión y los permisos.
+- Usamos Docker Compose para levantar todo el sistema y Postman para demostrar el flujo completo.
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white" alt="Keycloak"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+</p>
 
 ---
 
